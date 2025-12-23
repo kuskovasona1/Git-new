@@ -1,0 +1,1 @@
+print("Skuska este raz")
